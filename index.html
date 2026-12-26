@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A personal portfolio website">
+  <title>Your Name | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Go to home">YN<span>.</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch colour theme">☾ <span>Theme</span></button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">ECE STUDENT · ASPIRING ENGINEER</p>
+        <!-- Replace the sample name and career goal below with your own details. -->
+        <h1>Hi, I’m <span>[Your name]</span>.</h1>
+        <p class="hero-intro">A B.E./B.Tech ECE student interested in <strong>[Embedded systems / VLSI / software developer role]</strong>. I enjoy learning by building useful things.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">See my projects</a>
+          <a class="button secondary" href="#contact">Contact me</a>
+        </div>
+        <p class="small-note">Welcome to my portfolio. Thanks for stopping by!</p>
+      </div>
+      <div class="hero-card" aria-label="Portfolio introduction card">
+        <div class="avatar" aria-hidden="true">YN</div>
+        <p class="card-label">CURRENTLY LEARNING</p>
+        <h2>Electronics &amp; technology</h2>
+        <p>Exploring circuits, code, and creative solutions—one project at a time.</p>
+        <span class="status"><i></i> Open to learning opportunities</span>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+        <h2>About <span>me</span></h2>
+      </div>
+      <!-- Replace this paragraph with a few sentences about yourself and your goal. -->
+      <div class="about-box">
+        <p>I’m <strong>[Your name]</strong>, an ECE student who is curious about how technology works. My career goal is to start a role in <strong>[Embedded systems / VLSI / software developer role]</strong>. I’m building my skills through coursework, practice, and hands-on projects.</p>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I WORK WITH</p>
+        <h2>My <span>skills</span></h2>
+      </div>
+      <!-- Edit, remove, or add skill tags to match your experience. -->
+      <div class="skill-list">
+        <span>C</span><span>Python</span><span>Arduino</span><span>Multisim</span><span>MATLAB</span><span>HTML</span><span>CSS</span><span>Git</span>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">THINGS I’VE MADE</p>
+        <h2>Featured <span>projects</span></h2>
+      </div>
+      <div class="project-grid">
+        <!-- Replace each project's name, description, tools, and GitHub link. -->
+        <article class="project-card">
+          <p class="project-number">PROJECT 01</p>
+          <h3>[Project 1 name]</h3>
+          <p>[Briefly explain what this project does and the problem it solves.]</p>
+          <p class="tools"><strong>Tools:</strong> [Tools used]</p>
+          <a class="text-link" href="[Project 1 GitHub link]" target="_blank" rel="noopener">View on GitHub ↗</a>
+        </article>
+        <article class="project-card">
+          <p class="project-number">PROJECT 02</p>
+          <h3>[Project 2 name]</h3>
+          <p>[Briefly explain what this project does and the problem it solves.]</p>
+          <p class="tools"><strong>Tools:</strong> [Tools used]</p>
+          <a class="text-link" href="[Project 2 GitHub link]" target="_blank" rel="noopener">View on GitHub ↗</a>
+        </article>
+        <article class="project-card">
+          <p class="project-number">PROJECT 03</p>
+          <h3>[Project 3 name]</h3>
+          <p>[Briefly explain what this project does and the problem it solves.]</p>
+          <p class="tools"><strong>Tools:</strong> [Tools used]</p>
+          <a class="text-link" href="[Project 3 GitHub link]" target="_blank" rel="noopener">View on GitHub ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="section-heading">
+        <p class="eyebrow">MY LEARNING JOURNEY</p>
+        <h2>Education &amp; <span>experience</span></h2>
+      </div>
+      <div class="education-card">
+        <!-- Replace the placeholders below with your actual education details. -->
+        <p class="project-number">[Passing year]</p>
+        <h3>B.E./B.Tech in Electronics and Communication Engineering</h3>
+        <p>[College name]</p>
+        <p class="tools"><strong>CGPA:</strong> [X]</p>
+      </div>
+      <div class="experience-grid">
+        <article class="mini-card">
+          <h3>Internship / training</h3>
+          <!-- Replace with your details, or write “None yet”. -->
+          <p>[Details or none]</p>
+        </article>
+        <article class="mini-card">
+          <h3>Certifications / achievements</h3>
+          <!-- Replace with your details, or write “None yet”. -->
+          <p>[Details or none]</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow">LET’S CONNECT</p>
+        <h2>Get in <span>touch</span></h2>
+      </div>
+      <p class="contact-intro">Have an opportunity, a question, or a project idea? Feel free to reach out.</p>
+      <!-- Replace the placeholders in the links below with your real email and profile URLs. -->
+      <div class="contact-links">
+        <a class="button primary" href="mailto:[Email]">Email me</a>
+        <a class="button secondary" href="[LinkedIn link]" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="button secondary" href="[GitHub link]" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+      <!-- To enable the resume button: upload your PDF into this same GitHub repository, then replace resume.pdf with its exact filename. -->
+      <a class="resume-link" href="resume.pdf" download>↓ Download my resume <span>(add your resume PDF first)</span></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made with care by [Your name]</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+
+  <!-- Small theme-switching JavaScript is included here, so no extra file is needed. -->
+  <script>
+    const themeButton = document.getElementById('themeToggle');
+    const savedTheme = localStorage.getItem('portfolio-theme');
+    if (savedTheme === 'dark') document.documentElement.dataset.theme = 'dark';
+
+    themeButton.addEventListener('click', () => {
+      const darkMode = document.documentElement.dataset.theme !== 'dark';
+      document.documentElement.dataset.theme = darkMode ? 'dark' : 'light';
+      localStorage.setItem('portfolio-theme', darkMode ? 'dark' : 'light');
+    });
+  </script>
+</body>
+</html>
